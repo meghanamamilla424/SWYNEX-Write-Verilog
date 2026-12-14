@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08: reset=0 enable=1 input_a=1 input_b=1),1,,PENDING,Add screenshot of Test 1 simulation output after running
+T02,Missing/unknown input (synthetic: input_b=x),x,,PENDING,Add screenshot of Test 2 simulation output after running
+T03,Constraint violation (synthetic: input_b=z; binary-only input constraint),x,,PENDING,Add screenshot of Test 3 simulation output after running
